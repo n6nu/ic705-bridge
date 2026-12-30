@@ -14,7 +14,7 @@ The WS suite — **WS**, **WS-MAP** and **EME65** — lives at
 ## Download
 
 Current build (V3, close to release):
-**[ic705-bridge-3.1.3-setup.exe](https://bridges.n6nu.org/beta/ic705-bridge-3.1.3-setup.exe)**
+**[ic705-bridge-3.1.5-setup.exe](https://bridges.n6nu.org/beta/ic705-bridge-3.1.5-setup.exe)**
 
 Take this one rather than the GitHub release: the v2.1.x installers were
 packaged without the Microsoft Visual C++ runtime, so on a clean Windows
