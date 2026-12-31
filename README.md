@@ -13,15 +13,14 @@ The WS suite — **WS**, **WS-MAP** and **EME65** — lives at
 
 ## Download
 
-Current build (V3, close to release):
-**[ic705-bridge-3.1.5-setup.exe](https://bridges.n6nu.org/beta/ic705-bridge-3.1.5-setup.exe)**
+Current release, v3.1.5:
+**[ic705-bridge-3.1.5-setup.exe](https://github.com/n6nu/ic705-bridge/releases/download/v3.1.5/ic705-bridge-3.1.5-setup.exe)**
+([release notes and source](https://github.com/n6nu/ic705-bridge/releases/tag/v3.1.5))
 
-Take this one rather than the GitHub release: the v2.1.x installers were
-packaged without the Microsoft Visual C++ runtime, so on a clean Windows
-machine they start and close again immediately. This build carries the runtime
-with it. It also stops the Settings dialog writing its own fallbacks over this
-app's defaults -- on a fresh install, opening Settings and clicking OK used to
-turn CAT and TCI off and move the CAT port, none of which you asked it to do.
+This is the first official release of the V3 series. Please don't use releases
+older than v2.1.3 any more: those installers were packaged without the
+Microsoft Visual C++ runtime, so on a clean Windows machine they start and
+close again immediately.
 
 Older releases: the [releases page](https://github.com/n6nu/ic705-bridge/releases).
 
